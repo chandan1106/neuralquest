@@ -1,0 +1,27 @@
+name: aigame
+description: "Neural Quest - Learn AI Engineering through Games"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: any
+  sqflite: any
+  path: any
+  flutter_secure_storage: any
+  provider: any
+  shared_preferences: any
+  google_fonts: any
+  fl_chart: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+
+flutter:
+  uses-material-design: true
